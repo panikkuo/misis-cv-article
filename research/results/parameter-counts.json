@@ -1,0 +1,14 @@
+[
+  {
+    "depth": 4,
+    "trainable_parameters_from_source": 11194768
+  },
+  {
+    "depth": 7,
+    "trainable_parameters_from_source": 19174672
+  },
+  {
+    "depth": 11,
+    "trainable_parameters_from_source": 29814544
+  }
+]

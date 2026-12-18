@@ -1,0 +1,128 @@
+{
+  "models/model10M_dataset100/checkpoint_250.pt": {
+    "epoch": 250,
+    "steps": [
+      10000
+    ],
+    "lr": 2.5e-05
+  },
+  "models/model10M_dataset100/checkpoint_300.pt": {
+    "epoch": 300,
+    "steps": [
+      12000
+    ],
+    "lr": 2.5e-05
+  },
+  "models/model10M_dataset25/checkpoint_300.pt": {
+    "epoch": 300,
+    "steps": [
+      3000
+    ],
+    "lr": 5e-05
+  },
+  "models/model10M_dataset50/checkpoint_300.pt": {
+    "epoch": 300,
+    "steps": [
+      6000
+    ],
+    "lr": 5e-05
+  },
+  "models/model20M_dataset100/checkpoint_100.pt": {
+    "epoch": 100,
+    "steps": [
+      4000
+    ],
+    "lr": 0.0001
+  },
+  "models/model20M_dataset100/checkpoint_250.pt": {
+    "epoch": 250,
+    "steps": [
+      10000
+    ],
+    "lr": 5e-05
+  },
+  "models/model20M_dataset100/checkpoint_300.pt": {
+    "epoch": 300,
+    "steps": [
+      12000
+    ],
+    "lr": 2.5e-05
+  },
+  "models/model20M_dataset25/checkpoint_200.pt": {
+    "epoch": 200,
+    "steps": [
+      2000
+    ],
+    "lr": 5e-05
+  },
+  "models/model20M_dataset25/checkpoint_300.pt": {
+    "epoch": 300,
+    "steps": [
+      3000
+    ],
+    "lr": 2.5e-05
+  },
+  "models/model20M_dataset50/checkpoint_300.pt": {
+    "epoch": 300,
+    "steps": [
+      6000
+    ],
+    "lr": 5e-05
+  },
+  "models/model30M_dataset100/checkpoint_100.pt": {
+    "epoch": 100,
+    "steps": [
+      31900
+    ],
+    "lr": 0.0001
+  },
+  "models/model30M_dataset100/checkpoint_200.pt": {
+    "epoch": 200,
+    "steps": [
+      63800
+    ],
+    "lr": 5e-05
+  },
+  "models/model30M_dataset100/checkpoint_300.pt": {
+    "epoch": 300,
+    "steps": [
+      95700
+    ],
+    "lr": 2.5e-05
+  },
+  "models/model30M_dataset25/checkpoint_100.pt": {
+    "epoch": 100,
+    "steps": [
+      1000
+    ],
+    "lr": 5e-05
+  },
+  "models/model30M_dataset25/checkpoint_200.pt": {
+    "epoch": 200,
+    "steps": [
+      2000
+    ],
+    "lr": 5e-05
+  },
+  "models/model30M_dataset25/checkpoint_300.pt": {
+    "epoch": 300,
+    "steps": [
+      3000
+    ],
+    "lr": 2.5e-05
+  },
+  "models/model30M_dataset50/checkpoint_100.pt": {
+    "epoch": 100,
+    "steps": [
+      2000
+    ],
+    "lr": 5e-05
+  },
+  "models/model30M_dataset50/checkpoint_300.pt": {
+    "epoch": 300,
+    "steps": [
+      6000
+    ],
+    "lr": 5e-05
+  }
+}

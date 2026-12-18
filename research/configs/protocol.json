@@ -1,0 +1,88 @@
+{
+  "image_size": [
+    3,
+    256,
+    256
+  ],
+  "latent_size": [
+    4,
+    32,
+    32
+  ],
+  "latent_scale": 0.18215,
+  "vae": "stabilityai/sd-vae-ft-mse",
+  "vae_frozen": true,
+  "models": [
+    {
+      "depth": 4,
+      "parameters": 11194768
+    },
+    {
+      "depth": 7,
+      "parameters": 19174672
+    },
+    {
+      "depth": 11,
+      "parameters": 29814544
+    }
+  ],
+  "shared_architecture": {
+    "hidden_size": 384,
+    "heads": 6,
+    "head_dimension": 64,
+    "mlp_ratio": 4,
+    "patch_size": 2,
+    "tokens": 256,
+    "learn_sigma": false,
+    "target": "epsilon"
+  },
+  "datasets": {
+    "25": 5091,
+    "50": 10183,
+    "100": 20370,
+    "nested": true,
+    "stratified_prefix_seed": 42
+  },
+  "diffusion": {
+    "training_steps": 1000,
+    "schedule": "cosine",
+    "offset": 0.008,
+    "beta_max": 0.999,
+    "loss": "MSE"
+  },
+  "training": {
+    "logged_epochs": 300,
+    "current_notebook_batch_size": 128,
+    "current_notebook_gradient_accumulation": 4,
+    "current_notebook_ema_decay": 0.999,
+    "historical_hyperparameters_fully_confirmed": false,
+    "unresolved_optimizer_counter_mismatch": true
+  },
+  "generation": {
+    "count_per_configuration": 4096,
+    "sampler": "DDPM",
+    "actual_evaluations": 999,
+    "code_indices": "998..0",
+    "unused_num_steps_argument": 50,
+    "seed": 42,
+    "batch_size": 64,
+    "vae_batch_size": 16,
+    "weights": "EMA"
+  },
+  "metrics": {
+    "package": "clean-fid",
+    "version": "0.1.35",
+    "mode": "clean",
+    "feature_dimension": 2048,
+    "feature_model": "Inception-v3",
+    "reference_count": 20370,
+    "reference_is_independent": false,
+    "batch_size": 64,
+    "workers": 4,
+    "kid_subsets": 100,
+    "kid_subset_size": 1000,
+    "kid_seed": 42,
+    "kid_std_ddof": 0,
+    "kid_multiplier": 1
+  }
+}

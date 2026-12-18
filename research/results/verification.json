@@ -1,0 +1,83 @@
+{
+  "class_sha256": "dc9b8a7607f87c452a11111a72dc8a5cc9177cc1f7298e41f0c6499c10ee384c",
+  "sections": [
+    "Введение",
+    "Анализ работ",
+    "Постановка задачи",
+    "Решение",
+    "Заключение"
+  ],
+  "bibliography_order_correct": true,
+  "bibliography_count": 20,
+  "references_defined": true,
+  "floats_mentioned_before_declaration": true,
+  "prohibited_style_words_absent": true,
+  "equations": 3,
+  "optimizer_counter_table_removed": true,
+  "training_logs": {
+    "model10M_dataset100": 300,
+    "model10M_dataset25": 300,
+    "model10M_dataset50": 300,
+    "model20M_dataset100": 300,
+    "model20M_dataset25": 300,
+    "model20M_dataset50": 300,
+    "model30M_dataset100": 300,
+    "model30M_dataset25": 300,
+    "model30M_dataset50": 300
+  },
+  "dataset_counts": [
+    5091,
+    10183,
+    20370
+  ],
+  "nested": true,
+  "metric_rows": 9,
+  "collage_examples": 36,
+  "latex_no_errors_or_overfull": true,
+  "pdf_info": [
+    "Creator:         LaTeX with hyperref",
+    "Producer:        xdvipdfmx (20250410)",
+    "CreationDate:    Mon Dec 14 21:05:30 2026 MSK",
+    "Custom Metadata: no",
+    "Metadata Stream: no",
+    "Tagged:          no",
+    "UserProperties:  no",
+    "Suspects:        no",
+    "Form:            none",
+    "JavaScript:      no",
+    "Pages:           7",
+    "Encrypted:       no",
+    "Page size:       595.28 x 841.89 pts (A4)",
+    "Page rot:        0",
+    "File size:       2799058 bytes",
+    "Optimized:       no",
+    "PDF version:     1.7"
+  ],
+  "author_sections_restored": {
+    "Введение": true,
+    "Анализ работ": true,
+    "Постановка задачи": true
+  },
+  "author_source_sha256": "7d7031dbe07332e627a7abc6555d0430b47d61732e5ff63312bf64cc4c53525b",
+  "pdf_sha256": "654eea6011c498e74c0788295d9bde39634d55de7a4eb671cae1fab9caf5a912",
+  "visual_review": {
+    "all_pages_reviewed": true,
+    "pages": 7,
+    "review_date": "2026-12-14"
+  },
+  "parameter_counts_from_source": [
+    {
+      "depth": 4,
+      "trainable_parameters_from_source": 11194768
+    },
+    {
+      "depth": 7,
+      "trainable_parameters_from_source": 19174672
+    },
+    {
+      "depth": 11,
+      "trainable_parameters_from_source": 29814544
+    }
+  ],
+  "repository_public_access_verified": true
+}

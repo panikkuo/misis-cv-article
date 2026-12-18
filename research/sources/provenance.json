@@ -1,0 +1,55 @@
+{
+  "access_date": "2026-12-14",
+  "template": {
+    "url": "https://github.com/sadekovlar/misis-article-latex",
+    "commit": "7b16e2c99fc8e0eab64be02f10fd2077c956dc6f",
+    "class_sha256": "dc9b8a7607f87c452a11111a72dc8a5cc9177cc1f7298e41f0c6499c10ee384c"
+  },
+  "local_repository_origin": "https://github.com/panikkuo/dit-research",
+  "repository_public_access_verified": true,
+  "department_publications": [
+    {
+      "author": "Аскари Хеммат С.",
+      "title": "Применение синтетических данных из UnrealEngine для обучения модели сегментации мебели",
+      "seminar_date": "2025-05-30",
+      "issue": 4,
+      "publication_year": 2025,
+      "pages": "13–16",
+      "EDN": "FMSJUI",
+      "url": "https://misis.ru/files/-/97ac0ca5f5966e7f7da4a99f1b3bd35b/kik_2025_1.pdf"
+    },
+    {
+      "author": "Шевченко Г. В.",
+      "title": "Эмбединги как инструмент для анализа визуального сходства",
+      "seminar_date": "2025-12-26",
+      "issue": 5,
+      "publication_year": 2026,
+      "pages": "143–149",
+      "EDN": null,
+      "url": "https://misis.ru/files/-/41f69c37b68def41ea566922c56b898e/kik_2025_2.pdf"
+    }
+  ],
+  "classification_sources": {
+    "GRNTI_28_23_15": "https://grnti.ru/?p1=28&p2=23&p3=15",
+    "GRNTI_primary_library_example": "https://cat.gpntb.ru/?id=EC%2FShowFull&irbDb=KATBW&mfn=6361",
+    "ASJC_1702_1707": "https://support.qs.com/hc/en-gb/articles/4406036892562-All-Science-Journal-Classifications-ASJC-Codes",
+    "OECD_1_2": "https://www.itu.int/ITU-D/ict/events/panama06/material/28_OCDE_Presentation_classifications_e.pdf"
+  },
+  "user_clarifications": {
+    "data_direction": "increases rightward",
+    "model_direction": "increases downward",
+    "affiliation": "ИТКН НИТУ МИСиС, no department",
+    "filtering": "All images visually reviewed by the author; 795 images of unsatisfactory visual quality excluded.",
+    "duplicate_loss_fragment": "removed by author before final copy",
+    "checkpoint_policy": "no further checkpoint inspection after user request; previously extracted discrepancy retained as unresolved limitation"
+  },
+  "repository_http_status": 200,
+  "repository_page_isPrivate": false,
+  "revision": {
+    "author_sections_restored": true,
+    "equations": 3,
+    "optimizer_counter_table_removed": true,
+    "vae_rationale_source": "https://arxiv.org/html/2212.09748v2#A4",
+    "pages": 7
+  }
+}

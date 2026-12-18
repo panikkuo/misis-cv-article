@@ -1,0 +1,245 @@
+{
+  "model10M_dataset100": {
+    "epoch": 300,
+    "parameters": 11194768,
+    "depth": 4,
+    "optimizer_groups": [
+      {
+        "lr": 2.5e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 0.0,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": null,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "decoupled_weight_decay": true
+      }
+    ],
+    "steps": [
+      12000
+    ],
+    "scaler": {}
+  },
+  "model10M_dataset25": {
+    "epoch": 300,
+    "parameters": 11194768,
+    "depth": 4,
+    "optimizer_groups": [
+      {
+        "lr": 5e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 0.0,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": null,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "decoupled_weight_decay": true
+      }
+    ],
+    "steps": [
+      3000
+    ],
+    "scaler": {}
+  },
+  "model10M_dataset50": {
+    "epoch": 300,
+    "parameters": 11194768,
+    "depth": 4,
+    "optimizer_groups": [
+      {
+        "lr": 5e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 0.0,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": null,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "decoupled_weight_decay": true
+      }
+    ],
+    "steps": [
+      6000
+    ],
+    "scaler": {}
+  },
+  "model20M_dataset100": {
+    "epoch": 300,
+    "parameters": 19174672,
+    "depth": 7,
+    "optimizer_groups": [
+      {
+        "lr": 2.5e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 0.0,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": null,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "decoupled_weight_decay": true
+      }
+    ],
+    "steps": [
+      12000
+    ],
+    "scaler": {}
+  },
+  "model20M_dataset25": {
+    "epoch": 300,
+    "parameters": 19174672,
+    "depth": 7,
+    "optimizer_groups": [
+      {
+        "lr": 2.5e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 0.0,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": null,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "decoupled_weight_decay": true
+      }
+    ],
+    "steps": [
+      3000
+    ],
+    "scaler": {}
+  },
+  "model20M_dataset50": {
+    "epoch": 300,
+    "parameters": 19174672,
+    "depth": 7,
+    "optimizer_groups": [
+      {
+        "lr": 5e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 0.0,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": null,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "decoupled_weight_decay": true
+      }
+    ],
+    "steps": [
+      6000
+    ],
+    "scaler": {}
+  },
+  "model30M_dataset100": {
+    "epoch": 300,
+    "parameters": 29814544,
+    "depth": 11,
+    "optimizer_groups": [
+      {
+        "lr": 2.5e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 0.0,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": null,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "decoupled_weight_decay": true
+      }
+    ],
+    "steps": [
+      95700
+    ],
+    "scaler": {}
+  },
+  "model30M_dataset25": {
+    "epoch": 300,
+    "parameters": 29814544,
+    "depth": 11,
+    "optimizer_groups": [
+      {
+        "lr": 2.5e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 0.0,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": null,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "decoupled_weight_decay": true
+      }
+    ],
+    "steps": [
+      3000
+    ],
+    "scaler": {}
+  },
+  "model30M_dataset50": {
+    "epoch": 300,
+    "parameters": 29814544,
+    "depth": 11,
+    "optimizer_groups": [
+      {
+        "lr": 5e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 0.0,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": null,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "decoupled_weight_decay": true
+      }
+    ],
+    "steps": [
+      6000
+    ],
+    "scaler": {}
+  }
+}

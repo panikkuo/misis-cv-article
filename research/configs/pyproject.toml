@@ -1,0 +1,32 @@
+[project]
+name = "dit-research"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "accelerate>=1.15.0",
+    "asposestorage>=1.0.2",
+    "diffusers>=0.41.0",
+    "huggingface-hub>=1.33.0",
+    "marimo>=0.25.2",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "pillow>=13.0.0",
+    "safetensors>=0.8.0",
+    "torchvision>=0.29.1",
+    "tqdm>=4.70.1",
+]
+
+[project.scripts]
+dit-research = "dit_research:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.marimo.runtime]
+pythonpath = ["."]
+
+[tool.uv]
+package = false

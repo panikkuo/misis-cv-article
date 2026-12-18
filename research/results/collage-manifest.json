@@ -1,0 +1,218 @@
+[
+  {
+    "model": 10,
+    "dataset": 25,
+    "file": "research/data/examples/M10D25/000001.png",
+    "position_within_block": 1
+  },
+  {
+    "model": 10,
+    "dataset": 25,
+    "file": "research/data/examples/M10D25/000002.png",
+    "position_within_block": 2
+  },
+  {
+    "model": 10,
+    "dataset": 25,
+    "file": "research/data/examples/M10D25/000003.png",
+    "position_within_block": 3
+  },
+  {
+    "model": 10,
+    "dataset": 25,
+    "file": "research/data/examples/M10D25/000004.png",
+    "position_within_block": 4
+  },
+  {
+    "model": 10,
+    "dataset": 50,
+    "file": "research/data/examples/M10D50/000070.png",
+    "position_within_block": 1
+  },
+  {
+    "model": 10,
+    "dataset": 50,
+    "file": "research/data/examples/M10D50/000071.png",
+    "position_within_block": 2
+  },
+  {
+    "model": 10,
+    "dataset": 50,
+    "file": "research/data/examples/M10D50/000079.png",
+    "position_within_block": 3
+  },
+  {
+    "model": 10,
+    "dataset": 50,
+    "file": "research/data/examples/M10D50/000085.png",
+    "position_within_block": 4
+  },
+  {
+    "model": 10,
+    "dataset": 100,
+    "file": "research/data/examples/M10D100/000000.png",
+    "position_within_block": 1
+  },
+  {
+    "model": 10,
+    "dataset": 100,
+    "file": "research/data/examples/M10D100/000003.png",
+    "position_within_block": 2
+  },
+  {
+    "model": 10,
+    "dataset": 100,
+    "file": "research/data/examples/M10D100/000005.png",
+    "position_within_block": 3
+  },
+  {
+    "model": 10,
+    "dataset": 100,
+    "file": "research/data/examples/M10D100/000032.png",
+    "position_within_block": 4
+  },
+  {
+    "model": 20,
+    "dataset": 25,
+    "file": "research/data/examples/M20D25/002488.png",
+    "position_within_block": 1
+  },
+  {
+    "model": 20,
+    "dataset": 25,
+    "file": "research/data/examples/M20D25/002489.png",
+    "position_within_block": 2
+  },
+  {
+    "model": 20,
+    "dataset": 25,
+    "file": "research/data/examples/M20D25/002490.png",
+    "position_within_block": 3
+  },
+  {
+    "model": 20,
+    "dataset": 25,
+    "file": "research/data/examples/M20D25/002491.png",
+    "position_within_block": 4
+  },
+  {
+    "model": 20,
+    "dataset": 50,
+    "file": "research/data/examples/M20D50/000009.png",
+    "position_within_block": 1
+  },
+  {
+    "model": 20,
+    "dataset": 50,
+    "file": "research/data/examples/M20D50/000018.png",
+    "position_within_block": 2
+  },
+  {
+    "model": 20,
+    "dataset": 50,
+    "file": "research/data/examples/M20D50/000024.png",
+    "position_within_block": 3
+  },
+  {
+    "model": 20,
+    "dataset": 50,
+    "file": "research/data/examples/M20D50/000034.png",
+    "position_within_block": 4
+  },
+  {
+    "model": 20,
+    "dataset": 100,
+    "file": "research/data/examples/M20D100/000005.png",
+    "position_within_block": 1
+  },
+  {
+    "model": 20,
+    "dataset": 100,
+    "file": "research/data/examples/M20D100/000007.png",
+    "position_within_block": 2
+  },
+  {
+    "model": 20,
+    "dataset": 100,
+    "file": "research/data/examples/M20D100/000008.png",
+    "position_within_block": 3
+  },
+  {
+    "model": 20,
+    "dataset": 100,
+    "file": "research/data/examples/M20D100/000010.png",
+    "position_within_block": 4
+  },
+  {
+    "model": 30,
+    "dataset": 25,
+    "file": "research/data/examples/M30D25/000092.png",
+    "position_within_block": 1
+  },
+  {
+    "model": 30,
+    "dataset": 25,
+    "file": "research/data/examples/M30D25/000094.png",
+    "position_within_block": 2
+  },
+  {
+    "model": 30,
+    "dataset": 25,
+    "file": "research/data/examples/M30D25/000107.png",
+    "position_within_block": 3
+  },
+  {
+    "model": 30,
+    "dataset": 25,
+    "file": "research/data/examples/M30D25/000130.png",
+    "position_within_block": 4
+  },
+  {
+    "model": 30,
+    "dataset": 50,
+    "file": "research/data/examples/M30D50/000018.png",
+    "position_within_block": 1
+  },
+  {
+    "model": 30,
+    "dataset": 50,
+    "file": "research/data/examples/M30D50/000026.png",
+    "position_within_block": 2
+  },
+  {
+    "model": 30,
+    "dataset": 50,
+    "file": "research/data/examples/M30D50/000034.png",
+    "position_within_block": 3
+  },
+  {
+    "model": 30,
+    "dataset": 50,
+    "file": "research/data/examples/M30D50/000075.png",
+    "position_within_block": 4
+  },
+  {
+    "model": 30,
+    "dataset": 100,
+    "file": "research/data/examples/M30D100/000004.png",
+    "position_within_block": 1
+  },
+  {
+    "model": 30,
+    "dataset": 100,
+    "file": "research/data/examples/M30D100/000018.png",
+    "position_within_block": 2
+  },
+  {
+    "model": 30,
+    "dataset": 100,
+    "file": "research/data/examples/M30D100/000030.png",
+    "position_within_block": 3
+  },
+  {
+    "model": 30,
+    "dataset": 100,
+    "file": "research/data/examples/M30D100/000035.png",
+    "position_within_block": 4
+  }
+]
