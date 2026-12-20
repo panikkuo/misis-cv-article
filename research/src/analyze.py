@@ -76,7 +76,7 @@ lines=[]
 for d in [25,50,100]:
  for m in [10,20,30]:
   r=lookup[m,d];ls=next(x for x in summary if x['model']==m and x['dataset']==d)
-  lines.append(f'{d} & {ls["depth"]} & {f(P[m]/1e6,3)} & {f(r["fid"],2)} & ${f(r["kid_mean"],4)} \\pm {f(r["kid_std"],4)}$ \\\\')
+  lines.append(f'{d} & {ls["depth"]} & {f(r["fid"],2)} & ${f(r["kid_mean"],4)} \\pm {f(r["kid_std"],4)}$ \\\\')
 (RES/'metric-rows.tex').write_text('\n'.join(lines)+'\n')
 lines=[]
 for m in [10,20,30]:

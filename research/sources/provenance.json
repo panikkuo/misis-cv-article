@@ -51,5 +51,20 @@
     "optimizer_counter_table_removed": true,
     "vae_rationale_source": "https://arxiv.org/html/2212.09748v2#A4",
     "pages": 7
+  },
+  "teacher_revision": {
+    "date": "2026-12-21",
+    "review_source": "junk/Павлов Никифор Михаилович.docx",
+    "checking_prompt": "junk/pormt.md",
+    "reviewed_publication_repository": "panikkuo/misis-cv-article",
+    "table_numbering": "Roman as in actual review and original class",
+    "underlying_images": "public COVID-19 Radiography Database",
+    "author_dataset": {
+      "kind": "derived latent representations",
+      "url": "https://www.kaggle.com/datasets/panikapavlov/latents-sd-vae-ft-mse-256",
+      "version": 1,
+      "verified_on": "2026-12-21"
+    },
+    "independently_collected_medical_images": false
   }
 }
