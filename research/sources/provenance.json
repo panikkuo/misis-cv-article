@@ -19,14 +19,26 @@
       "url": "https://misis.ru/files/-/97ac0ca5f5966e7f7da4a99f1b3bd35b/kik_2025_1.pdf"
     },
     {
-      "author": "Шевченко Г. В.",
-      "title": "Эмбединги как инструмент для анализа визуального сходства",
-      "seminar_date": "2025-12-26",
-      "issue": 5,
-      "publication_year": 2026,
-      "pages": "143–149",
-      "EDN": null,
-      "url": "https://misis.ru/files/-/41f69c37b68def41ea566922c56b898e/kik_2025_2.pdf"
+      "author": "Мельникова М. Ф.",
+      "title": "Классификация катаракты глаза при помощи компьютерного зрения",
+      "seminar_date": "2024-05-30/2024-05-31",
+      "issue": 2,
+      "publication_year": 2024,
+      "pages": "100–104",
+      "EDN": "XEDDEM",
+      "url": "https://misis.ru/files/-/7914c2bff86d1a41832cf9bc14e3de9b/kik_2024_1.pdf",
+      "accessible_collection_mirror": "https://sadekov.su/Articles/kik_2024_1.pdf",
+      "EDN_source": {
+        "url": "https://misis.ru/files/-/97ac0ca5f5966e7f7da4a99f1b3bd35b/kik_2025_1.pdf",
+        "printed_page": 82,
+        "reference": 5
+      },
+      "EDN_additional_source": {
+        "url": "https://misis.ru/files/-/7030ef7ab572d5227e50a55006446a76/kik_2024_2.pdf",
+        "printed_page": 96,
+        "reference": 5
+      },
+      "verified_on": "2026-12-23"
     }
   ],
   "classification_sources": {
@@ -66,5 +78,41 @@
       "verified_on": "2026-12-21"
     },
     "independently_collected_medical_images": false
+  },
+  "teacher_revision_2026_12_23": {
+    "review_document": "/home/panikku-desktop/misis/dit-research/junk/Павлов Никифор Михаилович.docx",
+    "training_environment": {
+      "source": "Author clarification in chat, 23.12.2026",
+      "platform": "Kaggle",
+      "accelerator": "one NVIDIA T4",
+      "depth_choice": "4/7/11 blocks target approximately 10/20/30 million parameters",
+      "epochs_choice": "300 chosen empirically from preliminary runs; fixed for all nine configurations"
+    },
+    "changes": [
+      "Russian title and metric names; Russian figure axes",
+      "Concise figure captions without trailing full stops",
+      "arXiv website format in references 4 and 7",
+      "Russian descriptions of optimizer and evaluation protocol",
+      "Concrete depth selection by observed metric minima"
+    ],
+    "pending": null
+  },
+  "reference_18_replacement": {
+    "date": "2026-12-23",
+    "authorized_by": "User requested replacement of reference 18 and matching prose",
+    "replaced": {
+      "author": "Шевченко Г. В.",
+      "title": "Эмбединги как инструмент для анализа визуального сходства",
+      "seminar_date": "2025-12-26",
+      "issue": 5,
+      "publication_year": 2026,
+      "pages": "143–149",
+      "EDN": null,
+      "url": "https://misis.ru/files/-/41f69c37b68def41ea566922c56b898e/kik_2025_2.pdf"
+    },
+    "new_key": "melnikova",
+    "number_retained": 18,
+    "body_edit": "сравнение визуальных представлений → нейросетевой анализ медицинских изображений",
+    "EDN_verification": "XEDDEM read in the official MISIS collection bibliography; not a direct eLIBRARY card check"
   }
 }

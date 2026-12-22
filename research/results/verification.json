@@ -41,7 +41,7 @@
   "pdf_info": [
     "Creator:         LaTeX with hyperref",
     "Producer:        xdvipdfmx (20250410)",
-    "CreationDate:    Mon Dec 21 01:30:45 2026 MSK",
+    "CreationDate:    Wed Dec 23 00:14:49 2026 MSK",
     "Custom Metadata: no",
     "Metadata Stream: no",
     "Tagged:          no",
@@ -53,7 +53,7 @@
     "Encrypted:       no",
     "Page size:       595.28 x 841.89 pts (A4)",
     "Page rot:        0",
-    "File size:       2797045 bytes",
+    "File size:       2795098 bytes",
     "Optimized:       no",
     "PDF version:     1.7"
   ],
@@ -61,20 +61,20 @@
     "1": "для обучения систем анализа рентгенограмм грудной клетки требуются",
     "2": "рассматривается задача исследования зависимости качества безусловной генерации изображений",
     "3": "каждый блок содержит многоголовое самовнимание с шестью головами",
-    "4": "при переходе от к блокам выигрыш отрицателен на",
-    "5": "на рис представлены по четыре сгенерированных изображения для"
+    "4": "увеличение объёма данных улучшает обе метрики для каждого",
+    "5": "при переходе от к блокам выигрыш отрицателен на"
   },
   "figures_before_bibliography": true,
   "object_pages": {
-    "tab:data": 2,
     "fig:real": 2,
+    "tab:data": 2,
     "tab:matrix": 3,
     "tab:loss": 3,
     "fig:loss": 4,
     "fig:metrics": 4,
     "tab:metrics": 4,
-    "tab:gain": 4,
-    "fig:generated": 5
+    "fig:generated": 5,
+    "tab:gain": 5
   },
   "table_numbers_in_pdf": [
     "I",
@@ -84,13 +84,33 @@
     "V"
   ],
   "pdf_consecutive_pairs_compressed": true,
-  "pdf_sha256": "7e66f4f9395cd941c2fa51696b1a8e555f84f3ac08e7059576be0e851dad61d4",
+  "pdf_sha256": "893d816c1b9a38f262f959be98fc71534f9e7698fe9f1deee2084ca171400743",
+  "new_teacher_review": {
+    "date": "2026-12-23",
+    "fixed": [
+      "4.2",
+      "5.6",
+      "5.7",
+      "6.4",
+      "6.9",
+      "6.11",
+      "6.13"
+    ],
+    "pending": {}
+  },
+  "reference_18": {
+    "key": "melnikova",
+    "EDN": "XEDDEM",
+    "number": 18,
+    "linked_text_updated": true,
+    "following_numbers_preserved": true
+  },
   "visual_review": {
     "all_pages_reviewed": true,
     "pages": 7,
-    "review_date": "2026-12-21",
-    "renderer": "XeLaTeX and Poppler"
-  },
-  "original_results_and_figures_unchanged": true,
-  "teacher_dataset_criterion": "author-derived latent dataset cited; original medical images remain public; acceptance of derivative dataset requires teacher interpretation"
+    "review_date": "2026-12-23",
+    "renderer": "XeLaTeX and Poppler",
+    "pdf_sha256": "893d816c1b9a38f262f959be98fc71534f9e7698fe9f1deee2084ca171400743",
+    "experimental_results_and_figures_unchanged": true
+  }
 }

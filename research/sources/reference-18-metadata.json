@@ -1,0 +1,29 @@
+{
+  "reference_number": 18,
+  "author": "Мельникова М. Ф.",
+  "title": "Классификация катаракты глаза при помощи компьютерного зрения",
+  "seminar_date": "2024-05-30/2024-05-31",
+  "issue": 2,
+  "publication_year": 2024,
+  "pages": "100–104",
+  "EDN": "XEDDEM",
+  "url": "https://misis.ru/files/-/7914c2bff86d1a41832cf9bc14e3de9b/kik_2024_1.pdf",
+  "accessible_collection_mirror": "https://sadekov.su/Articles/kik_2024_1.pdf",
+  "EDN_source": {
+    "url": "https://misis.ru/files/-/97ac0ca5f5966e7f7da4a99f1b3bd35b/kik_2025_1.pdf",
+    "printed_page": 82,
+    "reference": 5
+  },
+  "EDN_additional_source": {
+    "url": "https://misis.ru/files/-/7030ef7ab572d5227e50a55006446a76/kik_2024_2.pdf",
+    "printed_page": 96,
+    "reference": 5
+  },
+  "verified_on": "2026-12-23",
+  "collection_mirror_sha256": "8d00e228eb73a94783036cd7cac5a3ce139c2ba3de21bf97acae31f622baf36e",
+  "original_pages_checked": [
+    "2",
+    "100–104"
+  ],
+  "evidence_note": "Author, title, seminar date, issue, year and pages checked in the original collection; EDN checked in citations in two official MISIS collections."
+}

@@ -12,7 +12,7 @@ for m in re.finditer(r'\\cite\{([^}]+)\}',body):
  for key in m[1].split(','):
   if key not in cites:cites.append(key)
 assert keys==cites;checks['bibliography_order_correct']=True;checks['bibliography_count']=len(keys)
-assert len(keys)==21 and {'askari','shevchenko','roentgen','latents'}<=set(keys)
+assert len(keys)==21 and {'askari','melnikova','roentgen','latents'}<=set(keys)
 labels=re.findall(r'\\label\{([^}]+)\}',body);refs=re.findall(r'\\(?:eqref|ref)\{([^}]+)\}',body);assert set(refs)<=set(labels)
 checks['references_defined']=True
 for m in re.finditer(r'\\label\{((?:fig|tab):[^}]+)\}',body):
@@ -34,7 +34,7 @@ assert r'$H_D$' not in body and r'$H_S$' not in body
 assert 'sd-vae-ft-mse' not in body
 assert not re.search(r':\s*\\begin\{equation\}',body)
 checks['teacher_text_items_fixed']=True
-for key in ['askari','shevchenko']:
+for key in ['askari','melnikova']:
  entry=re.search(r'\\bibitem\{'+key+r'\}(.*?)(?=\\bibitem|\\end\{thebibliography\})',s,re.S)[1]
  for phrase in [' / ',' // ','научно-технологического семинара кафедры','Выпуск~','Национальный исследовательский технологический университет']:
   assert phrase in entry,(key,phrase)

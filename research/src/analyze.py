@@ -26,7 +26,7 @@ for ax,d in zip(axs,[25,50,100]):
   ax.plot(range(1,301),ys,c=col,lw=.8,label=f'{P[m]/1e6:.2f} млн')
   summary.append({'model':m,'dataset':d,'depth':{10:4,20:7,30:11}[m],'parameters':P[m],'mse_first':ys[0],'mse_last':ys[-1],'mse_last25':float(np.mean(ys[-25:]))})
  ax.set(title=f'{d} % данных',xlabel='Эпоха',yscale='log',ylim=(.18,1.08),xticks=[1,100,200,300]);ax.grid(alpha=.15);ax.legend(fontsize=6,frameon=False)
-axs[0].set_ylabel('Обучающая MSE (лог. шкала)')
+axs[0].set_ylabel('Среднеквадратичная ошибка')
 fig.tight_layout(pad=.4);fig.savefig(FIG/'loss.pdf');fig.savefig(FIG/'loss.png',dpi=220);plt.close(fig)
 # Preserve supplied graphs and include them in a single unmodified panel composition.
 from PIL import ImageOps
@@ -39,7 +39,7 @@ fig,axs=plt.subplots(1,2,figsize=(7.1,2.5))
 for d,col,mark in zip([25,50,100],colors,['o','s','^']):
  for ax,key in zip(axs,['fid','kid_mean']):
   ax.plot([P[m]/1e6 for m in [10,20,30]],[float(lookup[m,d][key]) for m in [10,20,30]],color=col,marker=mark,lw=1,label=f'{d} %')
-for ax,ylabel in zip(axs,['FID ↓','KID ↓']):
+for ax,ylabel in zip(axs,['Расстояние Фреше ↓','Ядерное расхождение ↓']):
  ax.set(xlabel='Обучаемые параметры, млн',ylabel=ylabel,xticks=[11.19,19.17,29.81]);ax.grid(alpha=.15);ax.legend(frameon=False,fontsize=7)
 fig.tight_layout(pad=.5);fig.savefig(FIG/'metrics.pdf');fig.savefig(FIG/'metrics.png',dpi=220);plt.close(fig)
 gains=[]
